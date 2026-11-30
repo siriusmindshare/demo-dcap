@@ -1,6 +1,7 @@
 # DCAP repository configuration labs
 A local, runnable training scaffold following the requested dcap structure. Only the monthly-enrollment demonstration is implemented. It uses fictional records, configurable input checks, reusable functions and CSV reports. Star-rating files are explicit placeholders, not rating calculations. Dataset inventory and owners are worksheets awaiting confirmation.
 
+
 ## Owners and scope
 Workstream owner, QA reviewer, publication owner and GitHub reviewers: assign before operational use. CODEOWNERS entries are commented examples. They do not request reviewers or enforce approvals. Confirm GitHub organization rules separately.
 
