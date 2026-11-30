@@ -3,7 +3,7 @@ monthly_enrollment:
   allowed_states: [CA, NY, TX]
   allow_extra_columns: false
 comparison:
-  change_threshold_pct: 10
+  change_threshold_pct: 4
   decimal_places: 2
   rounding: ROUND_HALF_UP
 # Training rules only. Obtain approval before adapting them to real DCAP data.
